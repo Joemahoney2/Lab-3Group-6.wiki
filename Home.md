@@ -3,7 +3,7 @@
 ### Instructor: William Ray
 ### Members: Adam Harper, Celina Luckevich, Joseph Mahoney, Joshua Warren
 Division 1: Individual Lab Notes  
-* Adam Harper
-* Celina Luckevich
-* Joseph Mahoney
-* Joshua Warren
+* [Adam Harper](https://github.com/Joemahoney2/Lab-3Group-6/wiki/Individual-Lab-Notes---Adam-Harper)
+* [Celina Luckevich](https://github.com/Joemahoney2/Lab-3Group-6/wiki/Individual-Lab-Notes---Celina-Luckevich)
+* [Joseph Mahoney](https://github.com/Joemahoney2/Lab-3Group-6/wiki/Individual-Lab-Notes---Joseph-Mahoney)
+* [Joshua Warren](https://github.com/Joemahoney2/Lab-3Group-6/wiki/Individual-Lab-Notes---Joshua-Warren)
