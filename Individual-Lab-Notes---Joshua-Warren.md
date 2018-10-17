@@ -8,5 +8,5 @@
     Week Interim (3 - 9)  
 
 ### September ###
-    Week 1  
-        stuff
+#### Week 1 ####
+    stuff
