@@ -1,6 +1,6 @@
 # Joshua Warren #
 ## Organized Chronologically: ##
-* September  
+* [[September|https://github.com/Joemahoney2/Lab-3Group-6/wiki/Individual-Lab-Notes---Joshua-Warren#september]]  
     * Week 1 (12 - 18)  
     * Week 2 (19 - 25)  
     * Week 3 (26 - 2)  
