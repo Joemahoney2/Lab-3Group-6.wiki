@@ -1,5 +1,5 @@
 # Joshua Warren #
 ## Organized Chronologically: ##
-* September
+* September  
     Week 1
 * October
