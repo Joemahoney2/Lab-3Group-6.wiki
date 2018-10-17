@@ -1,1 +1,5 @@
-I should definitely write some stuff.
+# Joshua Warren #
+## Organized Chronologically: ##
+* September
+    Week 1
+* October
